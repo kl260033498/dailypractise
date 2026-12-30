@@ -1,0 +1,2 @@
+:root { --primary: #16a34a; }
+.title { color: var(--primary); }
